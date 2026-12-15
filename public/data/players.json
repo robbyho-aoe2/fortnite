@@ -4,9 +4,9 @@
     "alias": "not A theist",
     "realName": "Robby",
     "active": true,
-    "baseHC": 4.505739589720459,
-    "strFac": -0.011464551245942187,
-    "publishedHC": 4.49,
+    "baseHC": 4.399640513548673,
+    "strFac": -0.11827060954323754,
+    "publishedHC": 4.28,
     "seasonArchive": {
       "2023": {
         "games": 133,
@@ -43,9 +43,9 @@
     "alias": "MightyMosaic389",
     "realName": "Matt",
     "active": true,
-    "baseHC": 2.2380761828642703,
+    "baseHC": 2.4313580351263493,
     "strFac": -1.1272545714973499,
-    "publishedHC": 1.11,
+    "publishedHC": 1.3,
     "seasonArchive": {
       "2023": {
         "games": 160,
@@ -82,9 +82,9 @@
     "alias": "garfunkelmoose",
     "realName": "Mike Nolen",
     "active": true,
-    "baseHC": 2.350330688815044,
+    "baseHC": 2.428837020891967,
     "strFac": -0.6228953461435515,
-    "publishedHC": 1.73,
+    "publishedHC": 1.81,
     "seasonArchive": {
       "2023": {
         "games": 206,
@@ -121,9 +121,9 @@
     "alias": "TrdFrgsn20",
     "realName": "Doug",
     "active": true,
-    "baseHC": 0.44056210870890283,
-    "strFac": -0.21170658800013176,
-    "publishedHC": 0.23,
+    "baseHC": 0.6219145034218373,
+    "strFac": -0.10658440323195963,
+    "publishedHC": 0.52,
     "seasonArchive": {
       "2023": {
         "games": 202,
@@ -160,9 +160,9 @@
     "alias": "StrtldMoose",
     "realName": "Kyle",
     "active": true,
-    "baseHC": 4.074685330569391,
-    "strFac": 0.8799353280305395,
-    "publishedHC": 4.95,
+    "baseHC": 4.048882144180009,
+    "strFac": 0.5848258860219415,
+    "publishedHC": 4.63,
     "seasonArchive": {
       "2023": {
         "games": 137,
@@ -199,9 +199,9 @@
     "alias": "MootCapybara942",
     "realName": "Jim",
     "active": true,
-    "baseHC": 3.688419635996396,
+    "baseHC": 3.8695099796751924,
     "strFac": -0.4472910257894967,
-    "publishedHC": 3.24,
+    "publishedHC": 3.42,
     "seasonArchive": {
       "2023": {
         "games": 102,
@@ -277,9 +277,9 @@
     "alias": "WildingSumo4",
     "realName": "Chris",
     "active": true,
-    "baseHC": 4.039586971652782,
+    "baseHC": 4.051132454873496,
     "strFac": -0.7924264068711929,
-    "publishedHC": 3.25,
+    "publishedHC": 3.26,
     "seasonArchive": {
       "2024": {
         "games": 7,
@@ -334,8 +334,8 @@
     "alias": "Seaningo",
     "realName": "Sean",
     "active": true,
-    "baseHC": 6.368484912724258,
-    "strFac": 0.5934220111751676,
+    "baseHC": 6.331542004399373,
+    "strFac": 0.6268812006374801,
     "publishedHC": 6.96,
     "seasonArchive": {
       "2025": {
@@ -359,9 +359,9 @@
     "alias": "Vinyyy_13",
     "realName": "Vinny",
     "active": true,
-    "baseHC": 4.171905675335924,
+    "baseHC": 4.229406929690992,
     "strFac": 0.2518024378645884,
-    "publishedHC": 4.42,
+    "publishedHC": 4.48,
     "seasonArchive": {
       "2025": {
         "games": 201,
@@ -384,9 +384,9 @@
     "alias": "JimmyBwell",
     "realName": "Jimmy",
     "active": true,
-    "baseHC": 5.3236542246704674,
+    "baseHC": 5.442650059581436,
     "strFac": -0.008121443915123344,
-    "publishedHC": 5.32,
+    "publishedHC": 5.43,
     "seasonArchive": {
       "2025": {
         "games": 447,
@@ -409,9 +409,9 @@
     "alias": null,
     "realName": "LP",
     "active": false,
-    "baseHC": -3.4243430458213213,
+    "baseHC": -3.3412516904540976,
     "strFac": 0.4088455592137047,
-    "publishedHC": -3.02,
+    "publishedHC": -2.93,
     "seasonArchive": {}
   },
   {
