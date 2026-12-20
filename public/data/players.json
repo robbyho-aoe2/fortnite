@@ -5,8 +5,8 @@
     "realName": "Robby",
     "active": true,
     "baseHC": 4.399640513548673,
-    "strFac": -0.11827060954323754,
-    "publishedHC": 4.28,
+    "strFac": -0.09469970031090463,
+    "publishedHC": 4.3,
     "seasonArchive": {
       "2023": {
         "games": 133,
@@ -83,8 +83,8 @@
     "realName": "Mike Nolen",
     "active": true,
     "baseHC": 2.428837020891967,
-    "strFac": -0.6228953461435515,
-    "publishedHC": 1.81,
+    "strFac": -0.9047950106329912,
+    "publishedHC": 1.52,
     "seasonArchive": {
       "2023": {
         "games": 206,
@@ -122,8 +122,8 @@
     "realName": "Doug",
     "active": true,
     "baseHC": 0.6219145034218373,
-    "strFac": -0.10658440323195963,
-    "publishedHC": 0.52,
+    "strFac": -0.08750892115934662,
+    "publishedHC": 0.53,
     "seasonArchive": {
       "2023": {
         "games": 202,
@@ -161,8 +161,8 @@
     "realName": "Kyle",
     "active": true,
     "baseHC": 4.048882144180009,
-    "strFac": 0.5848258860219415,
-    "publishedHC": 4.63,
+    "strFac": 0.31290578143955255,
+    "publishedHC": 4.36,
     "seasonArchive": {
       "2023": {
         "games": 137,
@@ -200,8 +200,8 @@
     "realName": "Jim",
     "active": true,
     "baseHC": 3.8695099796751924,
-    "strFac": -0.4472910257894967,
-    "publishedHC": 3.42,
+    "strFac": -0.46559388153125264,
+    "publishedHC": 3.4,
     "seasonArchive": {
       "2023": {
         "games": 102,
@@ -239,8 +239,8 @@
     "realName": "Bello",
     "active": true,
     "baseHC": 2.6395165671956766,
-    "strFac": 0.04786630622839145,
-    "publishedHC": 2.69,
+    "strFac": 0.23670555837527898,
+    "publishedHC": 2.88,
     "seasonArchive": {
       "2023": {
         "games": 179,
@@ -335,8 +335,8 @@
     "realName": "Sean",
     "active": true,
     "baseHC": 6.331542004399373,
-    "strFac": 0.6268812006374801,
-    "publishedHC": 6.96,
+    "strFac": 0.7453444706270104,
+    "publishedHC": 7.08,
     "seasonArchive": {
       "2025": {
         "games": 371,
@@ -360,8 +360,8 @@
     "realName": "Vinny",
     "active": true,
     "baseHC": 4.229406929690992,
-    "strFac": 0.2518024378645884,
-    "publishedHC": 4.48,
+    "strFac": 0.1563462840466115,
+    "publishedHC": 4.39,
     "seasonArchive": {
       "2025": {
         "games": 201,
