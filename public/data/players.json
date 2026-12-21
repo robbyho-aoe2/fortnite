@@ -5,8 +5,8 @@
     "realName": "Robby",
     "active": true,
     "baseHC": 4.399640513548673,
-    "strFac": -0.09469970031090463,
-    "publishedHC": 4.3,
+    "strFac": -0.1160151227049141,
+    "publishedHC": 4.28,
     "seasonArchive": {
       "2023": {
         "games": 133,
@@ -122,8 +122,8 @@
     "realName": "Doug",
     "active": true,
     "baseHC": 0.6219145034218373,
-    "strFac": -0.08750892115934662,
-    "publishedHC": 0.53,
+    "strFac": -0.10395870385446061,
+    "publishedHC": 0.52,
     "seasonArchive": {
       "2023": {
         "games": 202,
@@ -161,8 +161,8 @@
     "realName": "Kyle",
     "active": true,
     "baseHC": 4.048882144180009,
-    "strFac": 0.31290578143955255,
-    "publishedHC": 4.36,
+    "strFac": 0.29629827952253096,
+    "publishedHC": 4.35,
     "seasonArchive": {
       "2023": {
         "games": 137,
@@ -335,8 +335,8 @@
     "realName": "Sean",
     "active": true,
     "baseHC": 6.331542004399373,
-    "strFac": 0.7453444706270104,
-    "publishedHC": 7.08,
+    "strFac": 0.7790824582646192,
+    "publishedHC": 7.11,
     "seasonArchive": {
       "2025": {
         "games": 371,
@@ -385,8 +385,8 @@
     "realName": "Jimmy",
     "active": true,
     "baseHC": 5.442650059581436,
-    "strFac": -0.008121443915123344,
-    "publishedHC": 5.43,
+    "strFac": 0.021681385932681513,
+    "publishedHC": 5.46,
     "seasonArchive": {
       "2025": {
         "games": 447,
@@ -410,8 +410,8 @@
     "realName": "LP",
     "active": false,
     "baseHC": -3.3412516904540976,
-    "strFac": 0.4088455592137047,
-    "publishedHC": -2.93,
+    "strFac": 0.732372204620291,
+    "publishedHC": -2.61,
     "seasonArchive": {}
   },
   {
