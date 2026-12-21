@@ -9510,5 +9510,25 @@
     "winningTeam": 1,
     "team1Threshold": 10,
     "team1ThresholdRaw": 10.11
+  },
+  {
+    "id": "game-1797823394630",
+    "date": "2026-12-21",
+    "team1": [
+      "sean",
+      "j2",
+      "lp"
+    ],
+    "team2": [
+      "robby",
+      "doug",
+      "kyle"
+    ],
+    "team1Score": 15.71,
+    "rawTeam1Score": 11,
+    "roundsPlayed": 14,
+    "winningTeam": 1,
+    "team1Threshold": 10,
+    "team1ThresholdRaw": 10.389999999999999
   }
 ]
